@@ -60,7 +60,7 @@
   ;; :ensure-system-package
   ;; Add agent installation configs here
   )
-(use-package pi-coding-agent
+(use-package pilish
   :ensure t)
 
 ;; Development tools
