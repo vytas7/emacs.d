@@ -82,6 +82,22 @@
 (use-package toml-mode :ensure t)
 (use-package typescript-mode :ensure t)
 (use-package yaml-mode :ensure t)
+;; Fonts: enable only arrow & comparison ligatures
+(use-package ligature
+  :ensure t
+  :config
+  (ligature-set-ligatures '(prog-mode markdown-mode gfm-mode)
+                          '(;; Arrows
+                            "->" "-->" "<-" "<--" "=>" "==>" "<=>"
+                            ;; Comparisons & walrus
+                            "==" "===" "!=" "!==" "<=" ">=" ":="
+                            ;; Math & operators
+                            "**" "//" "//=" "**=" "@="
+                            ;; Bitwise shifts
+                            "<<" ">>" "<<=" ">>="
+                            ;; Headings, rules & elision
+                            "##" "###" "####" "--" "---" "..."))
+  (global-ligature-mode t))
 ;; Themes
 (use-package github-modern-theme :ensure t :disabled)
 (use-package material-theme :ensure t :disabled)
